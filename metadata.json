@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Petpulse AI",
+  "description": "Comprehensive AI-powered pet care assistant for dog owners, featuring breed identification, personality assessment, health tracking, and AI veterinary advice.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
